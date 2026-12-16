@@ -13,16 +13,23 @@ Requirements
 Node.js 18 or newer
 VS Code
 Internet connection (weather and geocoding data come from Open-Meteo)
+
 Run in VS Code
 Extract WeatherNow.zip.
 Open the extracted WeatherNow folder in VS Code.
 Open Terminal → New Terminal.
+
 Run:
 npm install
 npm run dev
+
 Open the local URL printed by Vite (usually http://localhost:5173).
+
+
 API information
+
 Geocoding: https://geocoding-api.open-meteo.com/
+
 Current and forecast weather: https://api.open-meteo.com/
 No backend or database is needed for this frontend-focused project. Recent searches are stored in the browser's LocalStorage.
 
