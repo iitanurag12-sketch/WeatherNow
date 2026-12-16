@@ -31,6 +31,8 @@ API information
 Geocoding: https://geocoding-api.open-meteo.com/
 
 Current and forecast weather: https://api.open-meteo.com/
+
+
 No backend or database is needed for this frontend-focused project. Recent searches are stored in the browser's LocalStorage.
 
 Note
